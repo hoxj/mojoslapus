@@ -1,0 +1,60 @@
+body {
+  background-color: #FFB366;
+  font-family: Verdana;
+  text-align: center;
+  color: black;
+}
+
+h1, h2 {
+  color: #FF8800;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: #eb9234;
+}
+
+img {
+  border: 4px solid #FFB366;
+  margin: 5px;
+  object-fit: cover;
+}
+
+ol, ul {
+  text-align: left;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  background-color: white;
+}
+
+td {
+  text-align: center;
+}
+
+a {
+  color: #CC6600;
+}
+
+a:hover {
+  color: #FF8800;
+}
+
+input, select {
+  padding: 7px;
+  border: 1px solid #FFB366;
+}
+
+button {
+  background-color: #FFB366;
+  border: 2px solid #CC6600;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #FF8800;
+}
